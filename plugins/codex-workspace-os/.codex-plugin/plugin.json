@@ -1,0 +1,22 @@
+{
+  "name": "codex-workspace-os",
+  "version": "1.0.0",
+  "description": "为 Codex 提供工作区初始化、项目记忆和子文件夹创建工作流。",
+  "author": {
+    "name": "李厂长"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Workspace OS",
+    "shortDescription": "在 Codex 中初始化工作区并管理项目记忆。",
+    "longDescription": "将原 Claude Cowork 工作流适配到 Codex：创建 AGENTS.md 和 MEMORY.md，维护用户明确要求保存的项目记忆，并创建拥有独立指令与记忆的子文件夹。",
+    "developerName": "李厂长",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "初始化这个 Codex 工作区。",
+      "记住我接下来告诉你的项目约定。",
+      "为新项目创建一个独立子文件夹。"
+    ]
+  }
+}
